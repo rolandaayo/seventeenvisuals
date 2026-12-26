@@ -49,10 +49,6 @@
       {
         "source": "/presets/**",
         "destination": "/presets/**"
-      },
-      {
-        "source": "**",
-        "destination": "/index.html"
       }
     ],
     "cleanUrls": true,
